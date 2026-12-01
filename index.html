@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Proposal & Scope of Work</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #8E44AD; /* Purple */
+            --secondary-color: #D35400; /* Orange */
+            --accent-color: #F1C40F; /* Gold */
+            --dark-bg: #2C3E50;
+            --light-bg: #fdfbf7;
+            --text-color: #333;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- Header / Hero Section --- */
+        header {
+            background: linear-gradient(135deg, var(--dark-bg), var(--primary-color));
+            color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: var(--shadow);
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            animation: slideDown 1s ease-out;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            letter-spacing: 1px;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        /* --- Animations --- */
+        @keyframes slideDown {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* --- Container & Sections --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow);
+            opacity: 0; /* Hidden by default for scroll animation */
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* --- Tables --- */
+        .table-responsive {
+            overflow-x: auto;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+        }
+
+        th, td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: var(--white);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 0.9rem;
+        }
+
+        tr {
+            transition: background-color 0.3s ease;
+        }
+
+        tr:hover {
+            background-color: #f8f4ff;
+        }
+
+        /* Specific Table Styles */
+        .budget-table th { background-color: var(--dark-bg); }
+        .budget-table tr td:last-child { font-weight: bold; }
+        
+        .finance-table th { background-color: var(--primary-color); }
+        .finance-table tr td:last-child { font-weight: 600; color: var(--dark-bg); }
+
+        /* Categorization styling in Master Table */
+        td.category-row {
+            font-weight: bold;
+            color: var(--primary-color);
+            background-color: #fdfbf7;
+            text-transform: uppercase;
+        }
+
+        .option-block {
+            margin-bottom: 1rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px dashed #e0d6eb;
+        }
+
+        .option-block:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .option-title {
+            font-weight: 600;
+            color: var(--secondary-color);
+            margin-bottom: 0.4rem;
+        }
+
+        .inline-note {
+            font-size: 0.88rem;
+            color: #666;
+            font-style: italic;
+            margin-top: 4px;
+        }
+
+        .common-highlight {
+            background-color: #fef9e7;
+            border-left: 4px solid var(--accent-color);
+            padding: 10px 14px;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        /* --- Décor Placeholder Box --- */
+        .decor-placeholder {
+            background-color: #fdf8f4;
+            border: 2px dashed var(--secondary-color);
+            border-radius: 14px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .decor-placeholder h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .decor-placeholder p {
+            color: #555;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* --- Financial Notes Box --- */
+        .finance-notes {
+            margin-top: 1.5rem;
+            background-color: #f8f6fc;
+            border-left: 4px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 1.25rem 1.5rem;
+        }
+
+        .finance-notes p {
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            color: #444;
+        }
+
+        .finance-notes p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 10px;
+        }
+        
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            background-color: var(--dark-bg);
+            color: var(--white);
+            margin-top: 4rem;
+            border-top: 5px solid var(--accent-color);
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .company-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            color: var(--accent-color);
+        }
+
+        .planner-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .social-handle {
+            background: rgba(255,255,255,0.1);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #ddd;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        
+        .social-handle:hover {
+            background: rgba(255,255,255,0.2);
+            color: var(--white);
+        }
+
+        /* --- Mobile Tweaks --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .section { padding: 1.5rem; }
+            th, td { padding: 10px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Wedding Proposal</h1>
+        <div class="subtitle">Scope of Work, Deliverables & Estimated Investment</div>
+    </header>
+
+    <div class="container">
+
+        <!-- SHEET 1: EVENT DELIVERABLES -->
+        <div class="section" id="scope-section">
+            <h2>Sheet 1: Event Deliverables</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="25%">Event / Vertical</th>
+                            <th width="75%">Deliverables</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="category-row">Welcome</td>
+                            <td>
+                                <div class="option-block">
+                                    <div class="option-title">Option 1: Hawaiian Theme</div>
+                                    <ul>
+                                        <li>4 Dancers</li>
+                                        <li>Hawaiian Musicians</li>
+                                        <li>Tropical Garlands</li>
+                                        <li>Tropical Welcome Drinks</li>
+                                    </ul>
+                                </div>
+                                <div class="option-block">
+                                    <div class="option-title">Option 2: Bengali Welcome</div>
+                                    <ul>
+                                        <li>2 Dhaak Players</li>
+                                        <li>2 Dhunuchi Dancers</li>
+                                        <li>1 Tika Lady</li>
+                                    </ul>
+                                </div>
+                                <div class="option-block">
+                                    <div class="option-title">Option 3: Traditional Welcome</div>
+                                    <ul>
+                                        <li>4 Dholis</li>
+                                        <li>1 Tika Lady</li>
+                                    </ul>
+                                    <div class="inline-note">Note: Can also feature a high-energy entry with Delhi Dhol as a grand opening if interested in that artist group.</div>
+                                </div>
+                                <div class="common-highlight">
+                                    Common Across All Options: Make Your Own Hamper Station*
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="category-row">Mayra</td>
+                            <td>
+                                <ul>
+                                    <li>Line Array VRX Sound System</li>
+                                    <li>Basic Stage Lighting System</li>
+                                    <li>Live Singer</li>
+                                    <li>Dhol</li>
+                                    <li>Mama Pariwar Entry</li>
+                                    <li>Genset</li>
+                                    <li>DJ</li>
+                                    <li>90s Nostalgia Churan Counter</li>
+                                    <li>2 Giveaway / Activity Counters</li>
+                                    <li>4 Dancers</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="category-row">Sangeet</td>
+                            <td>
+                                <ul>
+                                    <li>Line Array VRX Sound System</li>
+                                    <li>State of the Art Stage Lighting System</li>
+                                    <li>Box Truss Structure</li>
+                                    <li>LED Wall (700–800 sq. ft.)</li>
+                                    <li>Special Effects (SFX)</li>
+                                    <li>Anchor</li>
+                                    <li>Choreography</li>
+                                    <li>DJ &amp; VJ</li>
+                                    <li>8 Dancers</li>
+                                    <li>Couple Entry</li>
+                                    <li>Hand Props</li>
+                                    <li>Genset</li>
+                                    <li>Event Concept &amp; Show Flow</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="category-row">Afterparty</td>
+                            <td>
+                                <ul>
+                                    <li>Line Array VRX Sound System</li>
+                                    <li>Truss Structure</li>
+                                    <li>Stage Lighting System</li>
+                                    <li>DJ</li>
+                                    <li>Live Percussionist</li>
+                                    <li>Special Effects (SFX)</li>
+                                    <li>Genset</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="category-row">Haldi</td>
+                            <td>
+                                <ul>
+                                    <li>Line Array VRX Sound System</li>
+                                    <li>DJ &amp; Anchor</li>
+                                    <li>4 Stall Games</li>
+                                    <li>2 Activity / Giveaway Counters</li>
+                                    <li>Special Effects (SFX)</li>
+                                    <li>Phoolon Ki Holi (Flower Shower)</li>
+                                    <li>4 Dancers</li>
+                                    <li>4 Carnival Characters (Mascots &amp; Characters)</li>
+                                    <li>Groom Entry</li>
+                                    <li>Genset</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="category-row">Baraat Nikasi</td>
+                            <td>
+                                <ul>
+                                    <li>Ghodi</li>
+                                    <li>Chhattar</li>
+                                    <li>30 Safa Bandhani</li>
+                                    <li>1 Groom Safa (If Required)</li>
+                                    <li>10 Dhol</li>
+                                    <li>Lighting System</li>
+                                    <li>Special Effects (SFX)</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="category-row">Hospitality</td>
+                            <td>
+                                <ul>
+                                    <li>2 Dedicated Shadows</li>
+                                    <li>3 Help Desk Personnel on Rotating Shift Basis (24x7 Guest Assistance)</li>
+                                    <li>3 Logistics Personnel</li>
+                                    <li>4 Porters</li>
+                                    <li>RSVP Calling &amp; Coordination</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="category-row">Wedding Stationery</td>
+                            <td>
+                                <ul>
+                                    <li>Luggage Tags</li>
+                                    <li>Welcome Letters</li>
+                                    <li>Wedding Itinerary</li>
+                                    <li>21 Pooja Wedding Cards</li>
+                                    <li>Thank You Notes</li>
+                                    <li>Car Stickers</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="category-row">Wedding Designing &amp; Content Creation</td>
+                            <td>
+                                <ul>
+                                    <li>Invitations</li>
+                                    <li>Sangeet Conceptualizations &amp; Visuals</li>
+                                    <li>Wardrobe Planner</li>
+                                    <li>Event Reminders</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SHEET 2: DÉCOR INCLUSIONS -->
+        <div class="section" id="decor-section">
+            <h2>Sheet 2: Décor Inclusions</h2>
+            <div class="decor-placeholder">
+                <h3>To Be Discussed &amp; Finalized</h3>
+                <p>
+                    Event-wise décor themes, mood boards, floral installations, seating layouts, and structural inclusions will be curated and finalized in our upcoming design consultations.
+                </p>
+            </div>
+        </div>
+
+        <!-- SHEET 3: ADD-ONS & RATES -->
+        <div class="section" id="budget-section">
+            <h2>Sheet 3: Add-ons &amp; Rates</h2>
+            <div class="table-responsive">
+                <table class="budget-table">
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Item</th>
+                            <th>Rates (₹)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Wedding Stationery</td>
+                            <td>Wedding Newspaper</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Overall Vibe</td>
+                            <td>ARD Drummers</td>
+                            <td>65,000</td>
+                        </tr>
+                        <tr>
+                            <td>Mayra</td>
+                            <td>Churan Wala</td>
+                            <td>17,000</td>
+                        </tr>
+                        <tr>
+                            <td>Mayra</td>
+                            <td>Potli Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Mayra or Haldi</td>
+                            <td>Sunglasses Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Sangeet</td>
+                            <td>Glitter Bar</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Resin Necklace Curating Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Candle Designing Counter</td>
+                            <td>35,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Bracelet Making Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi or Sangeet</td>
+                            <td>Perfume Blending Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Mayra or Haldi</td>
+                            <td>Block Printing Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Lip Balm Making Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Crochet Making Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Jewellery Box Customization Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Canvas Painting</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Mayra or Haldi</td>
+                            <td>Jooti Counter</td>
+                            <td>35,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Evil Eye &amp; Charms Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>Hydro Dripping Keychains &amp; Souvenirs Counter</td>
+                            <td>35,000</td>
+                        </tr>
+                        <tr>
+                            <td>Mayra or Haldi</td>
+                            <td>Scarf Counter</td>
+                            <td>30,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>DIY Japanese Fans</td>
+                            <td>45,000</td>
+                        </tr>
+                        <tr>
+                            <td>Haldi</td>
+                            <td>DIY Clay Art on Mirrors Counter</td>
+                            <td>35,000</td>
+                        </tr>
+                        <tr>
+                            <td>Baraat Nikasi</td>
+                            <td>Firecrackers</td>
+                            <td>30,000 - 40,000</td>
+                        </tr>
+                        <tr>
+                            <td>Baraat Nikasi</td>
+                            <td>DJ Van</td>
+                            <td>80,000</td>
+                        </tr>
+                        <tr>
+                            <td>Baraat Nikasi</td>
+                            <td>Vintage Cars</td>
+                            <td>50,000 &amp; Above</td>
+                        </tr>
+                        <tr>
+                            <td>Baraat Nikasi</td>
+                            <td>Luxury &amp; Sports Cars</td>
+                            <td>35,000 &amp; Above</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SHEET 4: FINANCIAL OVERVIEW -->
+        <div class="section" id="finance-section">
+            <h2>Sheet 4: Financial Overview</h2>
+            <div class="table-responsive">
+                <table class="finance-table">
+                    <thead>
+                        <tr>
+                            <th width="50%">Vertical</th>
+                            <th width="50%">Estimated Investment</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Event &amp; Entertainment</td>
+                            <td>₹14,00,000/- – ₹15,00,000/-</td>
+                        </tr>
+                        <tr>
+                            <td>Décor</td>
+                            <td>₹8,00,000/- – ₹10,00,000/-</td>
+                        </tr>
+                        <tr>
+                            <td>Hospitality</td>
+                            <td>₹75,000/-</td>
+                        </tr>
+                        <tr>
+                            <td>Design &amp; Content</td>
+                            <td>To Be Discussed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="finance-notes">
+                <p><strong>Billed at Actuals:</strong> Logistics, Music Licenses, Alcohol Licenses (as applicable), and Room Hampers will be charged on an actual-cost basis.</p>
+                <p><strong>Note on Estimated Ranges:</strong> These figures are indicative ranges based on our preliminary discussion. As we progress through detailed planning and finalize your exact preferences and deliverables, we will lock in the final commercial breakdown.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="company-name">THE VELVET EVENT JUNCTION</div>
+            <div class="planner-name">Wedding Planner: Swati Daga Narsaria</div>
+            <a href="https://instagram.com/eventswithswati" target="_blank" class="social-handle">
+                <i class="fab fa-instagram"></i> @eventswithswati
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Intersection Observer for scroll animations
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll(".section");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
